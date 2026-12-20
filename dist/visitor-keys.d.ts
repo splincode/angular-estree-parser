@@ -1,0 +1,24 @@
+import { NGChainedExpression, NGEmptyExpression, NGPipeExpression } from "./ast-transform/node-types.js";
+import { NGMicrosyntax, NGMicrosyntaxAs, NGMicrosyntaxExpression, NGMicrosyntaxKey, NGMicrosyntaxKeyedExpression, NGMicrosyntaxLet } from "./microsyntax/microsyntax-node-types.js";
+import "./types.js";
+export declare const visitorKeys: {
+  NGMicrosyntax: (keyof NGMicrosyntax)[];
+  NGMicrosyntaxAs: (keyof NGMicrosyntaxAs)[];
+  NGMicrosyntaxExpression: (keyof NGMicrosyntaxExpression)[];
+  NGMicrosyntaxKey: (keyof NGMicrosyntaxKey)[];
+  NGMicrosyntaxKeyedExpression: (keyof NGMicrosyntaxKeyedExpression)[];
+  NGMicrosyntaxLet: (keyof NGMicrosyntaxLet)[];
+  NGEmptyExpression: (keyof NGEmptyExpression)[];
+  NGPipeExpression: (keyof NGPipeExpression)[];
+  NGChainedExpression: (keyof NGChainedExpression)[];
+  NGDeferredParameter: string[];
+  NGErrorParameter: string[];
+  NGWhenTrigger: string[];
+  NGViewportTrigger: string[];
+  NGIdleTrigger: never[];
+  NGTimerTrigger: never[];
+  NGImmediateTrigger: never[];
+  NGNeverTrigger: never[];
+  NGInteractionTrigger: never[];
+  NGHoverTrigger: never[];
+};

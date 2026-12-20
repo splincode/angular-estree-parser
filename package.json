@@ -22,44 +22,6 @@
     "./block-parameter-candidate": "./dist/block-parameter-candidate.js"
   },
   "license": "MIT",
-  "scripts": {
-    "prepare": "yarn run build",
-    "test": "vitest",
-    "test-coverage": "vitest --coverage",
-    "lint": "run-p \"lint:*\"",
-    "lint:eslint": "eslint",
-    "lint:prettier": "prettier --check .",
-    "lint:types": "tsc --noEmit",
-    "fix": "run-s \"fix:*\"",
-    "fix:eslint": "yarn lint:eslint --fix",
-    "fix:prettier": "yarn lint:prettier --write",
-    "build": "tsdown --unbundle",
-    "release": "release-it"
-  },
-  "devDependencies": {
-    "@angular/compiler": "22.3.4",
-    "@babel/code-frame": "8.1.8",
-    "@babel/parser": "8.1.9",
-    "@babel/types": "8.1.8",
-    "@eslint/js": "10.0.1",
-    "@types/node": "26.6.12",
-    "@vitest/coverage-v8": "5.1.2",
-    "eslint": "10.17.0",
-    "eslint-config-prettier": "10.2.0",
-    "eslint-plugin-simple-import-sort": "14.0.0",
-    "eslint-plugin-unicorn": "81.0.2",
-    "globals": "17.15.0",
-    "jest-snapshot-serializer-raw": "2.0.0",
-    "lines-and-columns": "2.0.4",
-    "npm-run-all2": "9.1.0",
-    "prettier": "3.10.3",
-    "release-it": "21.3.0",
-    "tsdown": "0.23.11",
-    "typescript": "6.0.3",
-    "typescript-eslint": "8.76.0",
-    "vite": "8.4.4",
-    "vitest": "5.1.2"
-  },
   "peerDependencies": {
     "@angular/compiler": ">=22.3"
   },
@@ -74,6 +36,5 @@
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"
-  },
-  "packageManager": "yarn@4.19.0"
+  }
 }
