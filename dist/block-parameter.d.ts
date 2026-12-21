@@ -1,7 +1,10 @@
 import { ObjectExpression } from "@babel/types";
 import "./types.js";
 import { CommentLine, LocationInformation, NGNode } from "./ast-transform/node-types.js";
-export type NGDeferredTrigger = LocationInformation & ({
+type Phase = 'main' | 'prefetch' | 'hydrate';
+export type NGDeferredTrigger = LocationInformation & {
+  phase: Phase;
+} & ({
   type: 'NGIdleTrigger';
   timeout: number | null;
 } | {
@@ -25,14 +28,14 @@ export type NGDeferredTrigger = LocationInformation & ({
   type: 'NGWhenTrigger';
   expression: NGNode;
 });
-export type NGBlockParameter = LocationInformation & {
+export type NGBlockParameters = LocationInformation & {
   comments: CommentLine[];
 } & ({
-  type: 'NGDeferredParameter';
-  phase: 'main' | 'prefetch' | 'hydrate';
+  type: 'NGDeferredParameters';
   triggers: NGDeferredTrigger[];
 } | {
-  type: 'NGErrorParameter';
+  type: 'NGErrorParameters';
   expression: NGNode;
 });
-export declare function parseBlockParameter(blockName: string, text: string): NGBlockParameter | undefined;
+export declare function parseBlockParameters(blockName: string, text: string): NGBlockParameters | undefined;
+export {};

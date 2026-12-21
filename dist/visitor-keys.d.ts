@@ -11,8 +11,8 @@ export declare const visitorKeys: {
   NGEmptyExpression: (keyof NGEmptyExpression)[];
   NGPipeExpression: (keyof NGPipeExpression)[];
   NGChainedExpression: (keyof NGChainedExpression)[];
-  NGDeferredParameter: string[];
-  NGErrorParameter: string[];
+  NGDeferredParameters: string[];
+  NGErrorParameters: string[];
   NGWhenTrigger: string[];
   NGViewportTrigger: string[];
   NGIdleTrigger: never[];
